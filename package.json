@@ -1,0 +1,11 @@
+{
+  "name": "secretsanta",
+  "private": true,
+  "description": "Amigo Secreto en un solo archivo HTML",
+  "scripts": {
+    "build:css": "node scripts/inline-tailwind.mjs"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
